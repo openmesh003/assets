@@ -271,6 +271,27 @@
         "object"
       ],
       "thumbnail": "thumbnails/skeleton-key.png"
+    },
+    {
+      "id": "knife",
+      "name": "Knife",
+      "category": "Objects / Tools",
+      "description": "A folding pocket knife with a partly serrated blade and a skeleton frame handle, shown open.",
+      "asset": "models/knife.glb",
+      "formats": {
+        "glb": "models/knife.glb",
+        "blend": "models/knife.blend"
+      },
+      "license": "CC0-1.0",
+      "tags": [
+        "knife",
+        "pocket knife",
+        "folding knife",
+        "blade",
+        "tool",
+        "object"
+      ],
+      "thumbnail": "thumbnails/knife.png"
     }
   ]
 }
