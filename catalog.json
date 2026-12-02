@@ -292,6 +292,28 @@
         "object"
       ],
       "thumbnail": "thumbnails/knife.png"
+    },
+    {
+      "id": "tiny-christmas-tree",
+      "name": "Tiny Christmas Tree",
+      "category": "Objects / Winter",
+      "description": "A tiny stylized Christmas tree with three stacked, rounded tiers on a short trunk, about 9 cm tall.",
+      "asset": "models/tiny-christmas-tree.glb",
+      "formats": {
+        "glb": "models/tiny-christmas-tree.glb",
+        "blend": "models/tiny-christmas-tree.blend"
+      },
+      "license": "CC0-1.0",
+      "tags": [
+        "christmas tree",
+        "tiny christmas tree",
+        "tree",
+        "christmas",
+        "winter",
+        "decoration",
+        "object"
+      ],
+      "thumbnail": "thumbnails/tiny-christmas-tree.png"
     }
   ]
 }
